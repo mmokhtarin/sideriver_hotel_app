@@ -460,7 +460,7 @@ class _DashboardPageState extends State<DashboardPage> {
             ),
             const SizedBox(height: 8),
             SizedBox(
-              height: 175,
+              height: 195,
               child: ListView(
                 scrollDirection: Axis.horizontal,
                 children: [
