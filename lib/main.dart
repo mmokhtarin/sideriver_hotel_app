@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'pages/signup_page.dart';
 import 'pages/login_page.dart';
+import 'pages/dashboard_page.dart';
 import 'theme/app_theme.dart';
 
 void main() {
@@ -21,8 +22,7 @@ class SideRiverHotelApp extends StatelessWidget {
       routes: {
         '/signup': (context) => const SignupPage(),
         '/login': (context) => const LoginPage(),
-        '/dashboard': (context) =>
-            const _PlaceholderPage(title: 'Dashboard Page'),
+        '/dashboard': (context) => const DashboardPage(),
         '/rooms': (context) => const _PlaceholderPage(title: 'Room List Page'),
       },
     );
