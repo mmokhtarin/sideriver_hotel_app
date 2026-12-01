@@ -63,7 +63,7 @@ class _RoomListPageState extends State<RoomListPage> {
         price: 430,
         imagePath: 'assets/images/deluxe_city.png',
         shortDescription: 'Modern comfort overlooking Kuching city.',
-        detailedDescription: 'Thoughtfully designed with warm timber finishes, a work desk, rain shower and floor-to-ceiling windows facing the historic city center.',
+        detailedDescription: 'Designed with warm timber finishes, a work desk, rain shower and floor-to-ceiling windows facing the historic city center.',
         roomSize: '34 sqm',
         bedType: '1 King Bed',
         facilities: ['Wi-Fi', 'Parking', 'Swimming Pool'],
